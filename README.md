@@ -1,1 +1,4 @@
-This is a very basic port scanner written in c++. You are only allowed to scan networks with permission***
+Network port scanning is a very common enumeration technique used in a penetration test on a target. Nmap is a very popular and important tool 
+to learn how to use if your goal in your cybersecurity career is to become a pen tester. 
+It is also important to know how these tools work and be able to understand what the tool is doing.
+For example, how does a network scanner tell if a port is open vs closed? how are they able to retrieve the service and version of whatever is ruuning on a port? these are all things that any expert should know. This script can help visualize what the scanner is doing and how it can get the results that people studying cybersecurity see almost everyday. This is for educational purposes only and you are can only scan your own networks or other networks with explicit permission.
